@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Tech-Shop:Ecommerce Website",
+    "description": "A MERN-based platform to list properties with search, filters, and user authentication.",
+    "image": "/Images/Project-tech-shop.png",
+    "link": "https://info-teach-shop.onrender.com/"
+  },
+  {
+    "title": "Expense Tracker-Day-to-Day Record",
+    "description": "An online Resume builder with PDF export and user login system.",
+    "image": "/Images/Expense-Tracker.png",
+    "link": "https://expense-tracker-g25i.vercel.app/signup"
+  },
+  {
+    "title": "Car Rental Application",
+    "description": "A ML-powered system to recommend Amazon products. Built with MERN + ML model.",
+    "image": "/Images/Car-Rental.png",
+    "link": "https://your-demo-link.com"
+  },
+   {
+    "title": "Formwell-Construction Website",
+    "description": "A ML-powered system to recommend Amazon products. Built with MERN + ML model.",
+    "image": "/Images/Formwell.png",
+    "link": "https://formwell.in/index.php"
+  }
+]
