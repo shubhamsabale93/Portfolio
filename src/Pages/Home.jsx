@@ -18,19 +18,31 @@ import Cert3 from "../assets/Cyber.png"
   const [result, setResult] = useState("");
 
   const onSubmit = async (event) => {
-    event.preventDefault();
-    const formData = new FormData(event.target);
-    formData.append("access_key", "083e1352-ef5a-432b-8729-0ead58a95049");
+  event.preventDefault();
+  setResult("Sending...");
 
+  const formData = new FormData(event.target);
+  formData.append("access_key", import.meta.env.VITE_API_KEY);
+
+  try {
     const response = await fetch("https://api.web3forms.com/submit", {
       method: "POST",
       body: formData
     });
 
     const data = await response.json();
-    setResult(data.success ? "Form Submitted SuccessFully!" : "Error");
-  };
 
+    if (data.success) {
+      setResult("✅ Message sent successfully!");
+      event.target.reset();
+    } else {
+      setResult("❌ Failed to send message");
+    }
+  } catch (error) {
+    console.error(error);
+    setResult("❌ Network error");
+  }
+};
 
   return (
     <div className="min-h-screen bg-neutral-900 text-slate-100 antialiased">
