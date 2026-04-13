@@ -4,7 +4,7 @@ import Home from './Pages/Home';
 import About from './Pages/About';
 import Contact from './Pages/Contact';
 import { BrowserRouter, Routes ,Route} from 'react-router-dom';
-import Intro from './components/intro';
+import Introuce from './components/Introduce.jsx';
 import { useState,useEffect } from 'react';
 function App() {
 
@@ -22,7 +22,7 @@ function App() {
 
   return (
     <>
-     {!showHome && <Intro/>}   {/* Only intro */}
+     {!showHome && <Introuce/>}   {/* Only intro */}
       {showHome && <Home />}
     
     </>

@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react";
 import React from "react";
 
- function Intro() {
+ function Introduce() {
   const [hide, setHide] = useState(false);
 
   useEffect(() => {
     // Intro visible for 2.5 seconds
     const timer = setTimeout(() => {
       setHide(true);
-    }, 2500);
+    }, 3500);
 
     return () => clearTimeout(timer);
   }, []);
@@ -29,4 +29,4 @@ import React from "react";
   );
 }
 
-export default Intro;
+export default Introduce;
